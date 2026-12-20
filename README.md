@@ -44,4 +44,5 @@ I'm a self-taught coder from Indonesia. I'm learning JavaScript by building smal
 
 <p align="center">
   <a href="https://wakatime.com/@cfddd0c3-0925-47d6-87ff-21ff3d51c020"><img src="https://wakatime.com/badge/user/cfddd0c3-0925-47d6-87ff-21ff3d51c020.svg?style=flat" alt="Keii’s total coding time on WakaTime"></a>
+  <a href="https://wakatime.com/@cfddd0c3-0925-47d6-87ff-21ff3d51c020"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Fcfddd0c3-0925-47d6-87ff-21ff3d51c020%2Fstats%2Flast_7_days&amp;query=%24.data.human_readable_total&amp;label=last%207%20days&amp;color=477ca8&amp;style=flat" alt="WakaTime coding time over the last 7 days"></a>
 </p>
