@@ -11,3 +11,16 @@ I'm a self-taught coder from Indonesia. I'm learning JavaScript by building smal
 | [TapKit POS](https://tapkit.biz.id/) | Manage shifts, track inventory, and accept QRIS payments. | [Source](https://github.com/Keiixx22/omahcoding-POS) |
 | [Typing Test](https://typing-test-weld-three.vercel.app/) | Watch your speed and accuracy change as you type. | [Source](https://github.com/Keiixx22/Typing-Test) |
 | [Movie App](https://movie-card-phi.vercel.app/) | Search for movies and save your favorites. | [Source](https://github.com/Keiixx22/Movie-card) |
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Keiixx22&amp;theme=transparent&amp;hide_border=true&amp;hide_rank=true&amp;hide_title=true&amp;text_color=c9d1d9">
+    <img width="325" alt="GitHub stats for Keii" src="https://github-readme-stats.vercel.app/api?username=Keiixx22&amp;theme=transparent&amp;hide_border=true&amp;hide_rank=true&amp;hide_title=true&amp;text_color=24292f">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Keiixx22&amp;theme=transparent&amp;hide_border=true&amp;ring=5794d0&amp;fire=5794d0&amp;currStreakLabel=c9d1d9&amp;sideLabels=c9d1d9&amp;sideNums=c9d1d9&amp;currStreakNum=c9d1d9&amp;dates=c9d1d9">
+    <img width="419" alt="Keii - current and longest contribution streaks" src="https://streak-stats.demolab.com?user=Keiixx22&amp;theme=transparent&amp;hide_border=true&amp;ring=5794d0&amp;fire=5794d0&amp;currStreakLabel=24292f&amp;sideLabels=24292f&amp;sideNums=24292f&amp;currStreakNum=24292f&amp;dates=24292f">
+  </picture>
+</p>
