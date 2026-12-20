@@ -2,6 +2,11 @@
 
 I'm a self-taught coder from Indonesia. I'm learning JavaScript by building small web apps.
 
+<p>
+  <a href="https://wakatime.com/@cfddd0c3-0925-47d6-87ff-21ff3d51c020"><img src="https://wakatime.com/badge/user/cfddd0c3-0925-47d6-87ff-21ff3d51c020.svg?style=flat" alt="Keii’s total coding time on WakaTime"></a>
+  <a href="https://wakatime.com/@cfddd0c3-0925-47d6-87ff-21ff3d51c020"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Fcfddd0c3-0925-47d6-87ff-21ff3d51c020%2Fstats%2Flast_7_days&amp;query=%24.data.human_readable_total&amp;label=last%207%20days&amp;color=477ca8&amp;style=flat" alt="WakaTime coding time over the last 7 days"></a>
+</p>
+
 [Portfolio](https://portofolio-smoky-nu-40.vercel.app/#work) · [Instagram](https://www.instagram.com/pannntastic/) · [Email](mailto:gudgame.314@gmail.com)
 
 ## Selected projects
@@ -40,9 +45,4 @@ I'm a self-taught coder from Indonesia. I'm learning JavaScript by building smal
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Keiixx22&amp;theme=transparent&amp;hide_border=true&amp;ring=5794d0&amp;fire=5794d0&amp;currStreakLabel=c9d1d9&amp;sideLabels=c9d1d9&amp;sideNums=c9d1d9&amp;currStreakNum=c9d1d9&amp;dates=c9d1d9">
     <img width="419" alt="Keii - current and longest contribution streaks" src="https://streak-stats.demolab.com?user=Keiixx22&amp;theme=transparent&amp;hide_border=true&amp;ring=5794d0&amp;fire=5794d0&amp;currStreakLabel=24292f&amp;sideLabels=24292f&amp;sideNums=24292f&amp;currStreakNum=24292f&amp;dates=24292f">
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://wakatime.com/@cfddd0c3-0925-47d6-87ff-21ff3d51c020"><img src="https://wakatime.com/badge/user/cfddd0c3-0925-47d6-87ff-21ff3d51c020.svg?style=flat" alt="Keii’s total coding time on WakaTime"></a>
-  <a href="https://wakatime.com/@cfddd0c3-0925-47d6-87ff-21ff3d51c020"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Fcfddd0c3-0925-47d6-87ff-21ff3d51c020%2Fstats%2Flast_7_days&amp;query=%24.data.human_readable_total&amp;label=last%207%20days&amp;color=477ca8&amp;style=flat" alt="WakaTime coding time over the last 7 days"></a>
 </p>
