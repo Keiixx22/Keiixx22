@@ -1,6 +1,6 @@
-# Hi, I'm Pandu 👋
+# Hi, I'm Keii
 
-I'm a frontend developer from Surakarta, Indonesia, studying at Universitas Muhammadiyah Surakarta. I build interfaces with React and Tailwind CSS and use GSAP for motion. I'm learning Next.js and Laravel to build the backend for my apps, too.
+I'm a self-taught coder from Indonesia. I'm learning JavaScript by building small web apps.
 
 [Portfolio](https://portofolio-react-psi.vercel.app/) · [Instagram](https://www.instagram.com/pannntastic/) · [Email](mailto:gudgame.314@gmail.com)
 
