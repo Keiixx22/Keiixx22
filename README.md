@@ -2,7 +2,7 @@
 
 I'm a self-taught coder from Indonesia. I'm learning JavaScript by building small web apps.
 
-[Portfolio](https://portofolio-react-psi.vercel.app/) · [Instagram](https://www.instagram.com/pannntastic/) · [Email](mailto:gudgame.314@gmail.com)
+[Portfolio](https://portofolio-smoky-nu-40.vercel.app/#work) · [Instagram](https://www.instagram.com/pannntastic/) · [Email](mailto:gudgame.314@gmail.com)
 
 ## Selected projects
 
