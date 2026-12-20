@@ -41,3 +41,7 @@ I'm a self-taught coder from Indonesia. I'm learning JavaScript by building smal
     <img width="419" alt="Keii - current and longest contribution streaks" src="https://streak-stats.demolab.com?user=Keiixx22&amp;theme=transparent&amp;hide_border=true&amp;ring=5794d0&amp;fire=5794d0&amp;currStreakLabel=24292f&amp;sideLabels=24292f&amp;sideNums=24292f&amp;currStreakNum=24292f&amp;dates=24292f">
   </picture>
 </p>
+
+<p align="center">
+  <a href="https://wakatime.com/@cfddd0c3-0925-47d6-87ff-21ff3d51c020"><img src="https://wakatime.com/badge/user/cfddd0c3-0925-47d6-87ff-21ff3d51c020.svg?style=flat" alt="Keii’s total coding time on WakaTime"></a>
+</p>
