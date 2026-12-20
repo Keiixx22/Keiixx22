@@ -13,7 +13,7 @@ I'm a self-taught coder from Indonesia. I'm learning JavaScript by building smal
 
 | Project | What you can do | Code |
 | --- | --- | --- |
-| Mediora | Book an appointment with a doctor and track your place in the hospital queue. | [Source](https://github.com/Keiixx22/Mediora-Project) |
+| [Mediora](https://github.com/Keiixx22/Mediora-Project) | Book an appointment with a doctor and track your place in the hospital queue. | [Source](https://github.com/Keiixx22/Mediora-Project) |
 | [TapKit POS](https://tapkit.biz.id/) | Manage shifts, track inventory, and accept QRIS payments. | [Source](https://github.com/Keiixx22/omahcoding-POS) |
 | [Typing Test](https://typing-test-weld-three.vercel.app/) | Watch your speed and accuracy change as you type. | [Source](https://github.com/Keiixx22/Typing-Test) |
 | [Movie App](https://movie-card-phi.vercel.app/) | Search for movies and save your favorites. | [Source](https://github.com/Keiixx22/Movie-card) |
